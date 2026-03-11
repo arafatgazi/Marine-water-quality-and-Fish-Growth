@@ -1,0 +1,124 @@
+Marine Water Quality & Shrimp Growth Project – Practice Questions
+Part 1: Basic Python
+
+Create a Python program that stores temperature, salinity, oxygen, and feed data for 10 days.
+
+Write a Python loop that prints all temperature values greater than 30°C.
+
+Create a function:
+
+def shrimp_growth(temp, salinity, oxygen, feed):
+
+that returns an estimated shrimp weight.
+
+Write a program that calculates the average salinity of the dataset.
+
+Part 2: SQL Practice
+
+Assume table name: water_quality
+
+| id | date | location | temp | salinity | oxygen | feed | shrimp_weight |
+
+Questions
+
+Write an SQL query to show all data from the table.
+
+Find all rows where salinity is greater than 20.
+
+Show the average shrimp weight.
+
+Find the maximum temperature recorded.
+
+Show the average shrimp weight for each location using GROUP BY.
+
+Write a query that shows days where oxygen is less than 5.
+
+Part 3: Pandas Data Analysis
+
+Assume dataset: marine_data.csv
+
+Load the dataset using pandas.
+
+Display the first 5 rows.
+
+Show the shape of the dataset.
+
+Select rows 1 to 10 using iloc.
+
+Remove rows containing missing values.
+
+Show the average shrimp weight for each location using groupby.
+
+Merge two datasets:
+
+water_data
+
+growth_data
+
+using date.
+
+Combine two datasets using concat.
+
+Part 4: NumPy Practice
+
+Generate 100 random temperature values between 24 and 34.
+
+Generate 100 salinity values between 10 and 25.
+
+Stack temperature and salinity arrays using vstack.
+
+Reshape a NumPy array into 20 × 5.
+
+Create a dataset containing missing values and detect them.
+
+Part 5: Data Visualization
+
+Create a scatter plot of temperature vs shrimp weight.
+
+Create a bar chart showing average shrimp weight by location.
+
+Plot salinity vs shrimp growth.
+
+Create a line chart showing temperature change over time.
+
+Part 6: OOP Practice
+
+Create a class called:
+
+MarineDataAnalyzer
+
+Add a method that returns average temperature.
+
+Add a method that finds maximum salinity.
+
+Add a method that calculates average shrimp weight by location.
+
+Part 7: Prediction (Machine Learning)
+
+Split dataset into training and testing sets.
+
+Train a Linear Regression model to predict shrimp weight.
+
+Use the model to predict shrimp weight when:
+
+temp = 29
+
+salinity = 18
+
+oxygen = 6
+
+feed = 130
+
+Calculate Mean Squared Error.
+
+Create a scatter plot comparing actual vs predicted shrimp weight.
+
+Part 8: Marine Research Thinking
+
+Which environmental factor affects shrimp growth the most?
+
+What salinity range gives maximum shrimp weight?
+
+Is there a relationship between oxygen and shrimp growth?
+
+Which location shows the best shrimp production?
